@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ir-eval-metrics/static/css/main.bbab881d.css",
+    "main.js": "/ir-eval-metrics/static/js/main.da8dffa0.js",
+    "static/js/453.ff689db5.chunk.js": "/ir-eval-metrics/static/js/453.ff689db5.chunk.js",
+    "index.html": "/ir-eval-metrics/index.html",
+    "main.bbab881d.css.map": "/ir-eval-metrics/static/css/main.bbab881d.css.map",
+    "main.da8dffa0.js.map": "/ir-eval-metrics/static/js/main.da8dffa0.js.map",
+    "453.ff689db5.chunk.js.map": "/ir-eval-metrics/static/js/453.ff689db5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bbab881d.css",
+    "static/js/main.da8dffa0.js"
+  ]
+}
